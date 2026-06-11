@@ -14,7 +14,7 @@ matrix, and ROC/AUC.
 
 ## What it does
 
-The script (`src/hyperspectral_disease_detection.m`) runs end-to-end in one pass:
+The script (`hyperspectral_disease_detection.m`) runs end-to-end in one pass:
 
 1. Synthetic leaf generation — builds an elliptical leaf with midrib, veins, and
    texture; injects five disease lesions, each with a brown necrotic core and a
@@ -47,14 +47,8 @@ The script (`src/hyperspectral_disease_detection.m`) runs end-to-end in one pass
 - MATLAB (R2019b+ recommended; uses `vecnorm`, `imshow`, `imagesc`)
 - **Image Processing Toolbox** — required for `strel`, `imopen`, `imclose` in the combined method
 
-## Run it
 
-```matlab
-cd src
-hyperspectral_disease_detection
-```
-
-It opens the figures described above and prints the metrics block to the console, e.g.:
+## Output
 
 ```
 === PERFORMANCE METRICS ===
