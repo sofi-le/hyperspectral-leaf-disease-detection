@@ -10,8 +10,7 @@ matrix, and ROC/AUC.
 > data. It procedurally generates healthy and diseased leaf imagery, then simulates a
 > 30-band hyperspectral cube from it. This makes the methods fully reproducible and the
 > ground truth exact, which is ideal for developing and benchmarking detectors — but the
-> reflectance is modeled, not measured in the field. See [Roadmap](#roadmap) for how
-> real radiometer data would slot in.
+> reflectance is modeled, not measured in the field.
 
 ## What it does
 
